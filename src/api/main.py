@@ -61,13 +61,14 @@ app = FastAPI(
     ),
 )
 
-_allowed_origins_env = os.getenv("ALLOWED_ORIGINS", "http://localhost:5173,http://127.0.0.1:5173")
-_allowed_origins = [o.strip() for o in _allowed_origins_env.split(",") if o.strip()]
+_default_origins = ["http://localhost:5173", "http://127.0.0.1:5173"]
+_env_origins = [o.strip().rstrip("/") for o in os.getenv("ALLOWED_ORIGINS", "").split(",") if o.strip()]
+_allowed_origins = list(dict.fromkeys(_default_origins + _env_origins))
 
 app.add_middleware(
     CORSMiddleware,
     allow_origins=_allowed_origins,
-    allow_origin_regex=r"https://.*\.pages\.dev",
+    allow_origin_regex=r"^https://.*\.pages\.dev$",
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
@@ -238,6 +239,11 @@ class RecommendRequest(BaseModel):
 # ---------------------------------------------------------------------------
 # Endpoints
 # ---------------------------------------------------------------------------
+@app.get("/")
+def root() -> dict[str, str]:
+    return {"name": "AgroMatch API", "status": "ok", "docs": "/docs", "health": "/health"}
+
+
 @app.get("/health")
 def render_health_check() -> dict[str, str]:
     return {"status": "ok"}

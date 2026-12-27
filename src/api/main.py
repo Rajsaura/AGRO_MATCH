@@ -14,6 +14,7 @@ Run locally:
 from __future__ import annotations
 
 import math
+import os
 import pickle
 import sys
 import time
@@ -60,18 +61,13 @@ app = FastAPI(
     ),
 )
 
+_allowed_origins_env = os.getenv("ALLOWED_ORIGINS", "http://localhost:5173,http://127.0.0.1:5173")
+_allowed_origins = [o.strip() for o in _allowed_origins_env.split(",") if o.strip()]
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=[
-        "http://localhost",
-        "http://localhost:3000",
-        "http://localhost:5173",
-        "http://localhost:8501",
-        "http://127.0.0.1:3000",
-        "http://127.0.0.1:5173",
-        "http://127.0.0.1:8501",
-        "*",
-    ],
+    allow_origins=_allowed_origins,
+    allow_origin_regex=r"https://.*\.pages\.dev",
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
@@ -242,6 +238,11 @@ class RecommendRequest(BaseModel):
 # ---------------------------------------------------------------------------
 # Endpoints
 # ---------------------------------------------------------------------------
+@app.get("/health")
+def render_health_check() -> dict[str, str]:
+    return {"status": "ok"}
+
+
 @app.get("/api/health")
 def health_check() -> dict[str, str]:
     return {"status": "ok", "service": "AgroMatch FastAPI v2.0"}

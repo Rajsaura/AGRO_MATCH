@@ -57,10 +57,32 @@ IDP/
   - `fig1_e1_e6_rmse.png`, `fig2_missing_data_degradation.png`, `fig3_lambda_vs_ood.png`
   - `shap_crop_reco.png`, `shap_aayc_baseline.png`, `shap_aayc_residual.png`, `shap_aayc_residual_no_gw.png`
 
-## Run the Interactive Demo
+## Run the Full-Stack App (FastAPI Backend + React Frontend)
+Open two terminals from `e:\PROJECT\IDP\`:
+
+```powershell
+# Terminal 1 — FastAPI Backend (port 8000, serves /api/* and /figures/*)
+uvicorn src.api.main:app --reload
+# Interactive Swagger docs: http://localhost:8000/docs
+
+# Terminal 2 — React + Vite + Tailwind Frontend (port 5173)
+cd frontend
+npm install
+npm run dev
+# Open: http://localhost:5173
+```
+
+Legacy Streamlit demo (retained):
 ```powershell
 streamlit run app.py
 ```
+
+### API Endpoints (`src/api/main.py`)
+- `GET /api/health` — Service health check
+- `GET /api/locate?q=<location>` or `?lat=<float>&lon=<float>` — Maps to nearest of the 31 TN districts (warns if outside TN)
+- `POST /api/recommend` — Crop suitability, AAYC v2 decomposition, ~80% empirical prediction interval, limiting factors, profitability & break-even price, plus optional weather-simulator overrides
+- `GET /api/soil/{district}` — Aggregated SHC 2023–25 NPK, pH, OC, and micronutrient profile with sample count metadata
+- `GET /api/research-summary` — Benchmarks, ablations, stress tests, and `NDCG@3 = 0.975` Global Popularity Baseline comparison
 
 ## Full Reproducible Pipeline Order
 ```powershell

@@ -1,0 +1,820 @@
+id,year,crop,season,min_support_price
+794,2025-2026,Arhar(Tur),Kharif,8000.0
+795,2025-2026,Bajra,Kharif,2775.0
+796,2025-2026,Barley,Rabi,1980.0
+797,2025-2026,Copra - Ball,Others,12100.0
+798,2025-2026,Copra - Milling,Others,11582.0
+799,2025-2026,Cotton - Long Staple,Kharif,8110.0
+800,2025-2026,Cotton - Medium Staple,Kharif,7710.0
+801,2025-2026,Gram,Rabi,5650.0
+802,2025-2026,Groundnut In Shell,Kharif,7263.0
+803,2025-2026,Jowar - Hybrid,Kharif,3699.0
+804,2025-2026,Jowar - Maldandi,Kharif,3749.0
+805,2025-2026,Jute,Others,5650.0
+806,2025-2026,Maize,Kharif,2400.0
+807,2025-2026,Masur (Lentil),Rabi,6700.0
+808,2025-2026,Moong,Kharif,8768.0
+809,2025-2026,Nigerseed,Kharif,9537.0
+810,2025-2026,Paddy - Common,Kharif,2369.0
+811,2025-2026,Paddy - Grade 'A',Kharif,2389.0
+812,2025-2026,Ragi,Kharif,4886.0
+813,2025-2026,Rapeseed/Mustard,Rabi,5950.0
+814,2025-2026,Safflower,Rabi,5940.0
+815,2025-2026,Sesamum,Kharif,9846.0
+816,2025-2026,Soyabean - Yellow,Kharif,5328.0
+817,2025-2026,Sunflower Seed,Kharif,7721.0
+818,2025-2026,Urad,Kharif,7800.0
+819,2025-2026,Wheat,Rabi,2425.0
+768,2024-2025,Arhar(Tur),Kharif,7550.0
+769,2024-2025,Bajra,Kharif,2625.0
+770,2024-2025,Barley,Rabi,1850.0
+771,2024-2025,Copra - Ball,Others,12000.0
+772,2024-2025,Copra - Milling,Others,11160.0
+773,2024-2025,Cotton - Long Staple,Kharif,7521.0
+774,2024-2025,Cotton - Medium Staple,Kharif,7121.0
+775,2024-2025,Gram,Rabi,5440.0
+776,2024-2025,Groundnut In Shell,Kharif,6783.0
+777,2024-2025,Jowar - Hybrid,Kharif,3371.0
+778,2024-2025,Jowar - Maldandi,Kharif,3421.0
+779,2024-2025,Jute,Others,5335.0
+780,2024-2025,Maize,Kharif,2225.0
+781,2024-2025,Masur (Lentil),Rabi,6425.0
+782,2024-2025,Moong,Kharif,8682.0
+783,2024-2025,Nigerseed,Kharif,8717.0
+784,2024-2025,Paddy - Common,Kharif,2300.0
+785,2024-2025,Paddy - Grade 'A',Kharif,2320.0
+786,2024-2025,Ragi,Kharif,4290.0
+787,2024-2025,Rapeseed/Mustard,Rabi,5650.0
+788,2024-2025,Safflower,Rabi,5800.0
+789,2024-2025,Sesamum,Kharif,9267.0
+790,2024-2025,Soyabean - Yellow,Kharif,4892.0
+791,2024-2025,Sunflower Seed,Kharif,7280.0
+792,2024-2025,Urad,Kharif,7400.0
+793,2024-2025,Wheat,Rabi,2275.0
+742,2023-2024,Arhar(Tur),Kharif,7000.0
+743,2023-2024,Bajra,Kharif,2500.0
+744,2023-2024,Barley,Rabi,1735.0
+745,2023-2024,Copra - Ball,Others,11750.0
+746,2023-2024,Copra - Milling,Others,10860.0
+747,2023-2024,Cotton - Long Staple,Kharif,7020.0
+748,2023-2024,Cotton - Medium Staple,Kharif,6620.0
+749,2023-2024,Gram,Rabi,5335.0
+750,2023-2024,Groundnut In Shell,Kharif,6377.0
+751,2023-2024,Jowar - Hybrid,Kharif,3180.0
+752,2023-2024,Jowar - Maldandi,Kharif,3225.0
+753,2023-2024,Jute,Others,5050.0
+754,2023-2024,Maize,Kharif,2090.0
+755,2023-2024,Masur (Lentil),Rabi,6000.0
+756,2023-2024,Moong,Kharif,8558.0
+757,2023-2024,Nigerseed,Kharif,7734.0
+758,2023-2024,Paddy - Common,Kharif,2183.0
+759,2023-2024,Paddy - Grade 'A',Kharif,2203.0
+760,2023-2024,Ragi,Kharif,3846.0
+761,2023-2024,Rapeseed/Mustard,Rabi,5450.0
+762,2023-2024,Safflower,Rabi,5650.0
+763,2023-2024,Sesamum,Kharif,8635.0
+764,2023-2024,Soyabean - Yellow,Kharif,4600.0
+765,2023-2024,Sunflower Seed,Kharif,6760.0
+766,2023-2024,Urad,Kharif,6950.0
+767,2023-2024,Wheat,Rabi,2125.0
+712,2022-2023,Arhar(Tur),Kharif,6600.0
+713,2022-2023,Bajra,Kharif,2350.0
+714,2022-2023,Barley,Rabi,1635.0
+715,2022-2023,Copra - Ball,Others,11000.0
+716,2022-2023,Copra - Milling,Others,10590.0
+717,2022-2023,Cotton,Kharif,6080.0
+720,2022-2023,Cotton H-4,Kharif,6380.0
+718,2022-2023,Cotton - Long Staple,Kharif,6380.0
+719,2022-2023,Cotton - Medium Staple,Kharif,6080.0
+721,2022-2023,De-Husked Coconut,Others,2860.0
+722,2022-2023,Gram,Rabi,5230.0
+723,2022-2023,Groundnut In Shell,Kharif,5850.0
+724,2022-2023,Jowar - Hybrid,Kharif,2970.0
+725,2022-2023,Jowar - Maldandi,Kharif,2990.0
+726,2022-2023,Jute,Others,4750.0
+727,2022-2023,Maize,Kharif,1962.0
+728,2022-2023,Masur (Lentil),Rabi,5500.0
+729,2022-2023,Moong,Kharif,7755.0
+730,2022-2023,Nigerseed,Kharif,7287.0
+731,2022-2023,Paddy - Common,Kharif,2040.0
+732,2022-2023,Paddy - Grade 'A',Kharif,2060.0
+733,2022-2023,Ragi,Kharif,3578.0
+734,2022-2023,Rapeseed/Mustard,Rabi,5050.0
+735,2022-2023,Safflower,Rabi,5441.0
+736,2022-2023,Sesamum,Kharif,7830.0
+737,2022-2023,Soyabean - Yellow,Kharif,4300.0
+738,2022-2023,Sunflower Seed,Kharif,6400.0
+739,2022-2023,Toria,Rabi,
+740,2022-2023,Urad,Kharif,6600.0
+741,2022-2023,Wheat,Rabi,2015.0
+682,2021-2022,Arhar(Tur),Kharif,6300.0
+683,2021-2022,Bajra,Kharif,2250.0
+684,2021-2022,Barley,Rabi,1635.0
+685,2021-2022,Copra - Ball,Others,10600.0
+686,2021-2022,Copra - Milling,Others,10335.0
+687,2021-2022,Cotton,Kharif,5726.0
+690,2021-2022,Cotton H-4,Kharif,6025.0
+688,2021-2022,Cotton - Long Staple,Kharif,6025.0
+689,2021-2022,Cotton - Medium Staple,Kharif,5726.0
+691,2021-2022,De-Husked Coconut,Others,2800.0
+692,2021-2022,Gram,Rabi,5230.0
+693,2021-2022,Groundnut In Shell,Kharif,5550.0
+694,2021-2022,Jowar - Hybrid,Kharif,2738.0
+695,2021-2022,Jowar - Maldandi,Kharif,2758.0
+696,2021-2022,Jute,Others,4500.0
+697,2021-2022,Maize,Kharif,1870.0
+698,2021-2022,Masur (Lentil),Rabi,5500.0
+699,2021-2022,Moong,Kharif,7275.0
+700,2021-2022,Nigerseed,Kharif,6930.0
+701,2021-2022,Paddy - Common,Kharif,1940.0
+702,2021-2022,Paddy - Grade 'A',Kharif,1960.0
+703,2021-2022,Ragi,Kharif,3377.0
+704,2021-2022,Rapeseed/Mustard,Rabi,5050.0
+705,2021-2022,Safflower,Rabi,5441.0
+706,2021-2022,Sesamum,Kharif,7307.0
+707,2021-2022,Soyabean - Yellow,Kharif,3950.0
+708,2021-2022,Sunflower Seed,Kharif,6015.0
+709,2021-2022,Toria,Rabi,5050.0
+710,2021-2022,Urad,Kharif,6300.0
+711,2021-2022,Wheat,Rabi,2015.0
+654,2020-2021,Arhar(Tur),Kharif,6000.0
+655,2020-2021,Bajra,Kharif,2150.0
+656,2020-2021,Barley,Rabi,1600.0
+657,2020-2021,Copra - Ball,Others,10300.0
+658,2020-2021,Copra - Milling,Others,9960.0
+659,2020-2021,Cotton,Kharif,5515.0
+660,2020-2021,Cotton H-4,Kharif,5825.0
+661,2020-2021,De-Husked Coconut,Others,2700.0
+662,2020-2021,Gram,Rabi,5100.0
+663,2020-2021,Groundnut In Shell,Kharif,5275.0
+664,2020-2021,Jowar - Hybrid,Kharif,2620.0
+665,2020-2021,Jowar - Maldandi,Kharif,2640.0
+666,2020-2021,Jute,Others,4225.0
+667,2020-2021,Maize,Kharif,1850.0
+668,2020-2021,Masur (Lentil),Rabi,5100.0
+669,2020-2021,Moong,Kharif,7196.0
+670,2020-2021,Nigerseed,Kharif,6695.0
+671,2020-2021,Paddy - Common,Kharif,1868.0
+672,2020-2021,Paddy - Grade 'A',Kharif,1888.0
+673,2020-2021,Ragi,Kharif,3295.0
+674,2020-2021,Rapeseed/Mustard,Rabi,4650.0
+675,2020-2021,Safflower,Rabi,5327.0
+676,2020-2021,Sesamum,Kharif,6249.0
+677,2020-2021,Soyabean - Yellow,Kharif,3880.0
+678,2020-2021,Sunflower Seed,Kharif,5885.0
+679,2020-2021,Toria,Rabi,4650.0
+680,2020-2021,Urad,Kharif,6000.0
+681,2020-2021,Wheat,Rabi,1975.0
+626,2019-2020,Arhar(Tur),Kharif,5800.0
+627,2019-2020,Bajra,Kharif,2000.0
+628,2019-2020,Barley,Rabi,1525.0
+629,2019-2020,Copra - Ball,Others,9920.0
+630,2019-2020,Copra - Milling,Others,9521.0
+631,2019-2020,Cotton,Kharif,5255.0
+632,2019-2020,Cotton H-4,Kharif,5550.0
+633,2019-2020,De-Husked Coconut,Others,2571.0
+634,2019-2020,Gram,Rabi,4875.0
+635,2019-2020,Groundnut In Shell,Kharif,5090.0
+636,2019-2020,Jowar - Hybrid,Kharif,2550.0
+637,2019-2020,Jowar - Maldandi,Kharif,2570.0
+638,2019-2020,Jute,Others,3950.0
+639,2019-2020,Maize,Kharif,1760.0
+640,2019-2020,Masur (Lentil),Rabi,4800.0
+641,2019-2020,Moong,Kharif,7050.0
+642,2019-2020,Nigerseed,Kharif,5940.0
+643,2019-2020,Paddy - Common,Kharif,1815.0
+644,2019-2020,Paddy - Grade 'A',Kharif,1835.0
+645,2019-2020,Ragi,Kharif,3150.0
+646,2019-2020,Rapeseed/Mustard,Rabi,4425.0
+647,2019-2020,Safflower,Rabi,5215.0
+648,2019-2020,Sesamum,Kharif,6485.0
+649,2019-2020,Soyabean - Yellow,Kharif,3710.0
+650,2019-2020,Sunflower Seed,Kharif,5650.0
+651,2019-2020,Toria,Rabi,4425.0
+652,2019-2020,Urad,Kharif,5700.0
+653,2019-2020,Wheat,Rabi,1925.0
+598,2018-2019,Arhar(Tur),Kharif,5675.0
+599,2018-2019,Bajra,Kharif,1950.0
+600,2018-2019,Barley,Rabi,1440.0
+601,2018-2019,Copra - Ball,Others,7750.0
+602,2018-2019,Copra - Milling,Others,7511.0
+603,2018-2019,Cotton,Kharif,5150.0
+604,2018-2019,Cotton H-4,Kharif,5450.0
+605,2018-2019,De-Husked Coconut,Others,2030.0
+606,2018-2019,Gram,Rabi,4620.0
+607,2018-2019,Groundnut In Shell,Kharif,4890.0
+608,2018-2019,Jowar - Hybrid,Kharif,2430.0
+609,2018-2019,Jowar - Maldandi,Kharif,2450.0
+610,2018-2019,Jute,Others,3700.0
+611,2018-2019,Maize,Kharif,1700.0
+612,2018-2019,Masur (Lentil),Rabi,4475.0
+613,2018-2019,Moong,Kharif,6975.0
+614,2018-2019,Nigerseed,Kharif,5877.0
+615,2018-2019,Paddy - Common,Kharif,1750.0
+616,2018-2019,Paddy - Grade 'A',Kharif,1770.0
+617,2018-2019,Ragi,Kharif,2897.0
+618,2018-2019,Rapeseed/Mustard,Rabi,4200.0
+619,2018-2019,Safflower,Rabi,4945.0
+620,2018-2019,Sesamum,Kharif,6249.0
+621,2018-2019,Soyabean - Yellow,Kharif,3399.0
+622,2018-2019,Sunflower Seed,Kharif,5388.0
+623,2018-2019,Toria,Rabi,4190.0
+624,2018-2019,Urad,Kharif,5600.0
+625,2018-2019,Wheat,Rabi,1840.0
+569,2017-2018,Arhar(Tur),Kharif,5450.0
+570,2017-2018,Bajra,Kharif,1425.0
+571,2017-2018,Barley,Rabi,1410.0
+572,2017-2018,Copra - Ball,Others,6785.0
+573,2017-2018,Copra - Milling,Others,6500.0
+574,2017-2018,Cotton,Kharif,4020.0
+575,2017-2018,Cotton H-4,Kharif,4320.0
+576,2017-2018,De-Husked Coconut,Others,1760.0
+577,2017-2018,Gram,Rabi,4400.0
+578,2017-2018,Groundnut In Shell,Kharif,4450.0
+579,2017-2018,Jowar - Hybrid,Kharif,1700.0
+580,2017-2018,Jowar - Maldandi,Kharif,1725.0
+581,2017-2018,Jute,Others,3500.0
+582,2017-2018,Maize,Kharif,1425.0
+583,2017-2018,Masur (Lentil),Rabi,4250.0
+584,2017-2018,Moong,Kharif,5575.0
+585,2017-2018,Nigerseed,Kharif,4050.0
+586,2017-2018,Paddy - Common,Kharif,1550.0
+587,2017-2018,Paddy - Grade 'A',Kharif,1590.0
+588,2017-2018,Ragi,Kharif,1900.0
+589,2017-2018,Rapeseed/Mustard,Rabi,4000.0
+590,2017-2018,Safflower,Rabi,4100.0
+591,2017-2018,Sesamum,Kharif,5300.0
+592,2017-2018,Soyabean - Yellow,Kharif,3050.0
+593,2017-2018,Sugarcane,Others,255.0
+594,2017-2018,Sunflower Seed,Kharif,4100.0
+595,2017-2018,Toria,Rabi,3900.0
+596,2017-2018,Urad,Kharif,5400.0
+597,2017-2018,Wheat,Rabi,1735.0
+540,2016-2017,Arhar(Tur),Kharif,5050.0
+541,2016-2017,Bajra,Kharif,1330.0
+542,2016-2017,Barley,Rabi,1325.0
+543,2016-2017,Copra - Ball,Others,6240.0
+544,2016-2017,Copra - Milling,Others,5950.0
+545,2016-2017,Cotton,Kharif,3860.0
+546,2016-2017,Cotton H-4,Kharif,4160.0
+547,2016-2017,De-Husked Coconut,Others,1600.0
+548,2016-2017,Gram,Rabi,4000.0
+549,2016-2017,Groundnut In Shell,Kharif,4220.0
+550,2016-2017,Jowar - Hybrid,Kharif,1625.0
+551,2016-2017,Jowar - Maldandi,Kharif,1650.0
+552,2016-2017,Jute,Others,3200.0
+553,2016-2017,Maize,Kharif,1365.0
+554,2016-2017,Masur (Lentil),Rabi,3950.0
+555,2016-2017,Moong,Kharif,5225.0
+556,2016-2017,Nigerseed,Kharif,3825.0
+557,2016-2017,Paddy - Common,Kharif,1470.0
+558,2016-2017,Paddy - Grade 'A',Kharif,1510.0
+559,2016-2017,Ragi,Kharif,1725.0
+560,2016-2017,Rapeseed/Mustard,Rabi,3700.0
+561,2016-2017,Safflower,Rabi,3700.0
+562,2016-2017,Sesamum,Kharif,5000.0
+563,2016-2017,Soyabean - Yellow,Kharif,2775.0
+564,2016-2017,Sugarcane,Others,230.0
+565,2016-2017,Sunflower Seed,Kharif,3950.0
+566,2016-2017,Toria,Rabi,3560.0
+567,2016-2017,Urad,Kharif,5000.0
+568,2016-2017,Wheat,Rabi,1625.0
+511,2015-2016,Arhar(Tur),Kharif,4625.0
+512,2015-2016,Bajra,Kharif,1275.0
+513,2015-2016,Barley,Rabi,1225.0
+514,2015-2016,Copra - Ball,Others,5830.0
+515,2015-2016,Copra - Milling,Others,5550.0
+516,2015-2016,Cotton,Kharif,3800.0
+517,2015-2016,Cotton H-4,Kharif,4100.0
+518,2015-2016,De-Husked Coconut,Others,1500.0
+519,2015-2016,Gram,Rabi,3500.0
+520,2015-2016,Groundnut In Shell,Kharif,4030.0
+521,2015-2016,Jowar - Hybrid,Kharif,1570.0
+522,2015-2016,Jowar - Maldandi,Kharif,1590.0
+523,2015-2016,Jute,Others,2700.0
+524,2015-2016,Maize,Kharif,1325.0
+525,2015-2016,Masur (Lentil),Rabi,3400.0
+526,2015-2016,Moong,Kharif,4850.0
+527,2015-2016,Nigerseed,Kharif,3650.0
+528,2015-2016,Paddy - Common,Kharif,1410.0
+529,2015-2016,Paddy - Grade 'A',Kharif,1450.0
+530,2015-2016,Ragi,Kharif,1650.0
+531,2015-2016,Rapeseed/Mustard,Rabi,3350.0
+532,2015-2016,Safflower,Rabi,3300.0
+533,2015-2016,Sesamum,Kharif,4700.0
+534,2015-2016,Soyabean - Yellow,Kharif,2600.0
+535,2015-2016,Sugarcane,Others,230.0
+536,2015-2016,Sunflower Seed,Kharif,3800.0
+537,2015-2016,Toria,Rabi,3290.0
+538,2015-2016,Urad,Kharif,4625.0
+539,2015-2016,Wheat,Rabi,1525.0
+481,2014-2015,Arhar(Tur),Kharif,4350.0
+482,2014-2015,Bajra,Kharif,1250.0
+483,2014-2015,Barley,Rabi,1150.0
+484,2014-2015,Copra - Ball,Others,5500.0
+485,2014-2015,Copra - Milling,Others,5250.0
+486,2014-2015,Cotton,Kharif,3750.0
+487,2014-2015,Cotton H-4,Kharif,4050.0
+488,2014-2015,De-Husked Coconut,Others,1425.0
+489,2014-2015,Gram,Rabi,3175.0
+490,2014-2015,Groundnut In Shell,Kharif,4000.0
+491,2014-2015,Jowar - Hybrid,Kharif,1530.0
+492,2014-2015,Jowar - Maldandi,Kharif,1550.0
+493,2014-2015,Jute,Others,2400.0
+494,2014-2015,Maize,Kharif,1310.0
+495,2014-2015,Masur (Lentil),Rabi,3075.0
+496,2014-2015,Moong,Kharif,4600.0
+497,2014-2015,Nigerseed,Kharif,3600.0
+498,2014-2015,Paddy - Common,Kharif,1360.0
+499,2014-2015,Paddy - Grade 'A',Kharif,1400.0
+500,2014-2015,Ragi,Kharif,1550.0
+501,2014-2015,Rapeseed/Mustard,Rabi,3100.0
+502,2014-2015,Safflower,Rabi,3050.0
+503,2014-2015,Sesamum,Kharif,4600.0
+504,2014-2015,Soyabean - Black,Kharif,2500.0
+505,2014-2015,Soyabean - Yellow,Kharif,2560.0
+506,2014-2015,Sugarcane,Others,220.0
+507,2014-2015,Sunflower Seed,Kharif,3750.0
+508,2014-2015,Toria,Rabi,3020.0
+509,2014-2015,Urad,Kharif,4350.0
+510,2014-2015,Wheat,Rabi,1450.0
+451,2013-2014,Arhar(Tur),Kharif,4300.0
+452,2013-2014,Bajra,Kharif,1250.0
+453,2013-2014,Barley,Rabi,1100.0
+454,2013-2014,Copra - Ball,Others,5500.0
+455,2013-2014,Copra - Milling,Others,5250.0
+456,2013-2014,Cotton,Kharif,3700.0
+457,2013-2014,Cotton H-4,Kharif,4000.0
+458,2013-2014,De-Husked Coconut,Others,1425.0
+459,2013-2014,Gram,Rabi,3100.0
+460,2013-2014,Groundnut In Shell,Kharif,4000.0
+461,2013-2014,Jowar - Hybrid,Kharif,1500.0
+462,2013-2014,Jowar - Maldandi,Kharif,1520.0
+463,2013-2014,Jute,Others,2300.0
+464,2013-2014,Maize,Kharif,1310.0
+465,2013-2014,Masur (Lentil),Rabi,2950.0
+466,2013-2014,Moong,Kharif,4500.0
+467,2013-2014,Nigerseed,Kharif,3500.0
+468,2013-2014,Paddy - Common,Kharif,1310.0
+469,2013-2014,Paddy - Grade 'A',Kharif,1345.0
+470,2013-2014,Ragi,Kharif,1500.0
+471,2013-2014,Rapeseed/Mustard,Rabi,3050.0
+472,2013-2014,Safflower,Rabi,3000.0
+473,2013-2014,Sesamum,Kharif,4500.0
+474,2013-2014,Soyabean - Black,Kharif,2500.0
+475,2013-2014,Soyabean - Yellow,Kharif,2560.0
+476,2013-2014,Sugarcane,Others,210.0
+477,2013-2014,Sunflower Seed,Kharif,3700.0
+478,2013-2014,Toria,Rabi,3020.0
+479,2013-2014,Urad,Kharif,4300.0
+480,2013-2014,Wheat,Rabi,1400.0
+421,2012-2013,Arhar(Tur),Kharif,3850.0
+422,2012-2013,Bajra,Kharif,1175.0
+423,2012-2013,Barley,Rabi,980.0
+424,2012-2013,Copra - Ball,Others,5350.0
+425,2012-2013,Copra - Milling,Others,5100.0
+426,2012-2013,Cotton,Kharif,3600.0
+427,2012-2013,Cotton H-4,Kharif,3900.0
+428,2012-2013,De-Husked Coconut,Others,1400.0
+429,2012-2013,Gram,Rabi,3000.0
+430,2012-2013,Groundnut In Shell,Kharif,3700.0
+431,2012-2013,Jowar - Hybrid,Kharif,1500.0
+432,2012-2013,Jowar - Maldandi,Kharif,1520.0
+433,2012-2013,Jute,Others,2200.0
+434,2012-2013,Maize,Kharif,1175.0
+435,2012-2013,Masur (Lentil),Rabi,2900.0
+436,2012-2013,Moong,Kharif,4400.0
+437,2012-2013,Nigerseed,Kharif,3500.0
+438,2012-2013,Paddy - Common,Kharif,1250.0
+439,2012-2013,Paddy - Grade 'A',Kharif,1280.0
+440,2012-2013,Ragi,Kharif,1500.0
+441,2012-2013,Rapeseed/Mustard,Rabi,3000.0
+442,2012-2013,Safflower,Rabi,2800.0
+443,2012-2013,Sesamum,Kharif,4200.0
+444,2012-2013,Soyabean - Black,Kharif,2200.0
+445,2012-2013,Soyabean - Yellow,Kharif,2240.0
+446,2012-2013,Sugarcane,Others,170.0
+447,2012-2013,Sunflower Seed,Kharif,3700.0
+448,2012-2013,Toria,Rabi,2970.0
+449,2012-2013,Urad,Kharif,4300.0
+450,2012-2013,Wheat,Rabi,1350.0
+391,2011-2012,Arhar(Tur),Kharif,3200.0
+392,2011-2012,Bajra,Kharif,980.0
+393,2011-2012,Barley,Rabi,980.0
+394,2011-2012,Copra - Ball,Others,4775.0
+395,2011-2012,Copra - Milling,Others,4525.0
+396,2011-2012,Cotton,Kharif,2800.0
+397,2011-2012,Cotton H-4,Kharif,3300.0
+398,2011-2012,De-Husked Coconut,Others,1200.0
+399,2011-2012,Gram,Rabi,2800.0
+400,2011-2012,Groundnut In Shell,Kharif,2700.0
+401,2011-2012,Jowar - Hybrid,Kharif,980.0
+402,2011-2012,Jowar - Maldandi,Kharif,1000.0
+403,2011-2012,Jute,Others,1675.0
+404,2011-2012,Maize,Kharif,980.0
+405,2011-2012,Masur (Lentil),Rabi,2800.0
+406,2011-2012,Moong,Kharif,3500.0
+407,2011-2012,Nigerseed,Kharif,2900.0
+408,2011-2012,Paddy - Common,Kharif,1080.0
+409,2011-2012,Paddy - Grade 'A',Kharif,1110.0
+410,2011-2012,Ragi,Kharif,1050.0
+411,2011-2012,Rapeseed/Mustard,Rabi,2500.0
+412,2011-2012,Safflower,Rabi,2500.0
+413,2011-2012,Sesamum,Kharif,3400.0
+414,2011-2012,Soyabean - Black,Kharif,1650.0
+415,2011-2012,Soyabean - Yellow,Kharif,1690.0
+416,2011-2012,Sugarcane,Others,145.0
+417,2011-2012,Sunflower Seed,Kharif,2800.0
+418,2011-2012,Toria,Rabi,2425.0
+419,2011-2012,Urad,Kharif,3300.0
+420,2011-2012,Wheat,Rabi,1285.0
+361,2010-2011,Arhar(Tur),Kharif,3000.0
+362,2010-2011,Bajra,Kharif,880.0
+363,2010-2011,Barley,Rabi,780.0
+364,2010-2011,Copra - Ball,Others,4700.0
+365,2010-2011,Copra - Milling,Others,4450.0
+366,2010-2011,Cotton,Kharif,2500.0
+367,2010-2011,Cotton H-4,Kharif,3000.0
+368,2010-2011,De-Husked Coconut,Others,1200.0
+369,2010-2011,Gram,Rabi,2100.0
+370,2010-2011,Groundnut In Shell,Kharif,2300.0
+371,2010-2011,Jowar - Hybrid,Kharif,880.0
+372,2010-2011,Jowar - Maldandi,Kharif,900.0
+373,2010-2011,Jute,Others,1575.0
+374,2010-2011,Maize,Kharif,880.0
+375,2010-2011,Masur (Lentil),Rabi,2250.0
+376,2010-2011,Moong,Kharif,3170.0
+377,2010-2011,Nigerseed,Kharif,2450.0
+378,2010-2011,Paddy - Common,Kharif,1000.0
+379,2010-2011,Paddy - Grade 'A',Kharif,1030.0
+380,2010-2011,Ragi,Kharif,965.0
+381,2010-2011,Rapeseed/Mustard,Rabi,1850.0
+382,2010-2011,Safflower,Rabi,1800.0
+383,2010-2011,Sesamum,Kharif,2900.0
+384,2010-2011,Soyabean - Black,Kharif,1400.0
+385,2010-2011,Soyabean - Yellow,Kharif,1440.0
+386,2010-2011,Sugarcane,Others,139.12
+387,2010-2011,Sunflower Seed,Kharif,2350.0
+388,2010-2011,Toria,Rabi,1780.0
+389,2010-2011,Urad,Kharif,2900.0
+390,2010-2011,Wheat,Rabi,1120.0
+331,2009-2010,Arhar(Tur),Kharif,2300.0
+332,2009-2010,Bajra,Kharif,840.0
+333,2009-2010,Barley,Rabi,750.0
+334,2009-2010,Copra - Ball,Others,4700.0
+335,2009-2010,Copra - Milling,Others,4450.0
+336,2009-2010,Cotton,Kharif,2500.0
+337,2009-2010,Cotton H-4,Kharif,3000.0
+338,2009-2010,De-Husked Coconut,Others,1200.0
+339,2009-2010,Gram,Rabi,1760.0
+340,2009-2010,Groundnut In Shell,Kharif,2100.0
+341,2009-2010,Jowar - Hybrid,Kharif,840.0
+342,2009-2010,Jowar - Maldandi,Kharif,860.0
+343,2009-2010,Jute,Others,1375.0
+344,2009-2010,Maize,Kharif,840.0
+345,2009-2010,Masur (Lentil),Rabi,1870.0
+346,2009-2010,Moong,Kharif,2760.0
+347,2009-2010,Nigerseed,Kharif,2405.0
+348,2009-2010,Paddy - Common,Kharif,950.0
+349,2009-2010,Paddy - Grade 'A',Kharif,980.0
+350,2009-2010,Ragi,Kharif,915.0
+351,2009-2010,Rapeseed/Mustard,Rabi,1830.0
+352,2009-2010,Safflower,Rabi,1680.0
+353,2009-2010,Sesamum,Kharif,2850.0
+354,2009-2010,Soyabean - Black,Kharif,1350.0
+355,2009-2010,Soyabean - Yellow,Kharif,1390.0
+356,2009-2010,Sugarcane,Others,129.84
+357,2009-2010,Sunflower Seed,Kharif,2215.0
+358,2009-2010,Toria,Rabi,1735.0
+359,2009-2010,Urad,Kharif,2520.0
+360,2009-2010,Wheat,Rabi,1100.0
+301,2008-2009,Arhar(Tur),Kharif,2000.0
+302,2008-2009,Bajra,Kharif,840.0
+303,2008-2009,Barley,Rabi,680.0
+304,2008-2009,Copra - Ball,Others,3910.0
+305,2008-2009,Copra - Milling,Others,3660.0
+306,2008-2009,Cotton,Kharif,2500.0
+307,2008-2009,Cotton H-4,Kharif,3000.0
+308,2008-2009,De-Husked Coconut,Others,988.0
+309,2008-2009,Gram,Rabi,1730.0
+310,2008-2009,Groundnut In Shell,Kharif,2100.0
+311,2008-2009,Jowar - Hybrid,Kharif,840.0
+312,2008-2009,Jowar - Maldandi,Kharif,860.0
+313,2008-2009,Jute,Others,1250.0
+314,2008-2009,Maize,Kharif,840.0
+315,2008-2009,Masur (Lentil),Rabi,1870.0
+316,2008-2009,Moong,Kharif,2520.0
+317,2008-2009,Nigerseed,Kharif,2405.0
+318,2008-2009,Paddy - Common,Kharif,850.0
+319,2008-2009,Paddy - Grade 'A',Kharif,880.0
+320,2008-2009,Ragi,Kharif,915.0
+321,2008-2009,Rapeseed/Mustard,Rabi,1830.0
+322,2008-2009,Safflower,Rabi,1650.0
+323,2008-2009,Sesamum,Kharif,2750.0
+324,2008-2009,Soyabean - Black,Kharif,1350.0
+325,2008-2009,Soyabean - Yellow,Kharif,1390.0
+326,2008-2009,Sugarcane,Others,81.18
+327,2008-2009,Sunflower Seed,Kharif,2215.0
+328,2008-2009,Toria,Rabi,1735.0
+329,2008-2009,Urad,Kharif,2520.0
+330,2008-2009,Wheat,Rabi,1080.0
+270,2007-2008,Arhar(Tur),Kharif,1550.0
+271,2007-2008,Bajra,Kharif,600.0
+272,2007-2008,Barley,Rabi,650.0
+273,2007-2008,Copra - Ball,Others,3870.0
+274,2007-2008,Copra - Milling,Others,3620.0
+275,2007-2008,Cotton,Kharif,1800.0
+276,2007-2008,Cotton H-4,Kharif,2030.0
+277,2007-2008,Gram,Rabi,1600.0
+278,2007-2008,Groundnut In Shell,Kharif,1550.0
+279,2007-2008,Jowar - Hybrid,Kharif,600.0
+280,2007-2008,Jowar - Maldandi,Kharif,620.0
+281,2007-2008,Jute,Others,1055.0
+282,2007-2008,Maize,Kharif,620.0
+283,2007-2008,Masur (Lentil),Rabi,1700.0
+284,2007-2008,Moong,Kharif,1700.0
+285,2007-2008,Nigerseed,Kharif,1240.0
+286,2007-2008,Paddy - Common,Kharif,645.0
+287,2007-2008,Paddy - Grade 'A',Kharif,675.0
+288,2007-2008,Ragi,Kharif,600.0
+289,2007-2008,Rapeseed/Mustard,Rabi,1800.0
+290,2007-2008,Safflower,Rabi,1650.0
+291,2007-2008,Sesamum,Kharif,1580.0
+292,2007-2008,Soyabean - Black,Kharif,910.0
+293,2007-2008,Soyabean - Yellow,Kharif,1050.0
+294,2007-2008,Sugarcane,Others,81.18
+295,2007-2008,Sunflower Seed,Kharif,1510.0
+296,2007-2008,Tobacco - Black Soil (F2 Gr),Others,32.0
+297,2007-2008,Tobacco - Light Soil (L2 Gr),Others,34.0
+298,2007-2008,Toria,Rabi,1735.0
+299,2007-2008,Urad,Kharif,1700.0
+300,2007-2008,Wheat,Rabi,1000.0
+239,2006-2007,Arhar(Tur),Kharif,1410.0
+240,2006-2007,Bajra,Kharif,540.0
+241,2006-2007,Barley,Rabi,565.0
+242,2006-2007,Copra - Ball,Others,3840.0
+243,2006-2007,Copra - Milling,Others,3590.0
+244,2006-2007,Cotton,Kharif,1770.0
+245,2006-2007,Cotton H-4,Kharif,1990.0
+246,2006-2007,Gram,Rabi,1445.0
+247,2006-2007,Groundnut In Shell,Kharif,1520.0
+248,2006-2007,Jowar - Hybrid,Kharif,540.0
+249,2006-2007,Jowar - Maldandi,Kharif,555.0
+250,2006-2007,Jute,Others,1000.0
+251,2006-2007,Maize,Kharif,540.0
+252,2006-2007,Masur (Lentil),Rabi,1545.0
+253,2006-2007,Moong,Kharif,1520.0
+254,2006-2007,Nigerseed,Kharif,1220.0
+255,2006-2007,Paddy - Common,Kharif,580.0
+256,2006-2007,Paddy - Grade 'A',Kharif,610.0
+257,2006-2007,Ragi,Kharif,540.0
+258,2006-2007,Rapeseed/Mustard,Rabi,1715.0
+259,2006-2007,Safflower,Rabi,1565.0
+260,2006-2007,Sesamum,Kharif,1560.0
+261,2006-2007,Soyabean - Black,Kharif,900.0
+262,2006-2007,Soyabean - Yellow,Kharif,1020.0
+263,2006-2007,Sugarcane,Others,80.25
+264,2006-2007,Sunflower Seed,Kharif,1500.0
+265,2006-2007,Tobacco - Black Soil (F2 Gr),Others,32.0
+266,2006-2007,Tobacco - Light Soil (L2 Gr),Others,34.0
+267,2006-2007,Toria,Rabi,1680.0
+268,2006-2007,Urad,Kharif,1520.0
+269,2006-2007,Wheat,Rabi,750.0
+209,2005-2006,Arhar(Tur),Kharif,1400.0
+210,2005-2006,Bajra,Kharif,525.0
+211,2005-2006,Barley,Rabi,550.0
+212,2005-2006,Copra - Ball,Others,3820.0
+213,2005-2006,Copra - Milling,Others,3570.0
+214,2005-2006,Cotton,Kharif,1760.0
+215,2005-2006,Cotton H-4,Kharif,1880.0
+216,2005-2006,Gram,Rabi,1435.0
+217,2005-2006,Groundnut In Shell,Kharif,1520.0
+218,2005-2006,Jowar - Hybrid,Kharif,525.0
+219,2005-2006,Jute,Others,910.0
+220,2005-2006,Maize,Kharif,540.0
+221,2005-2006,Masur (Lentil),Rabi,1535.0
+222,2005-2006,Moong,Kharif,1520.0
+223,2005-2006,Nigerseed,Kharif,1200.0
+224,2005-2006,Paddy - Common,Kharif,570.0
+225,2005-2006,Paddy - Grade 'A',Kharif,600.0
+226,2005-2006,Ragi,Kharif,525.0
+227,2005-2006,Rapeseed/Mustard,Rabi,1715.0
+228,2005-2006,Safflower,Rabi,1565.0
+229,2005-2006,Sesamum,Kharif,1550.0
+230,2005-2006,Soyabean - Black,Kharif,900.0
+231,2005-2006,Soyabean - Yellow,Kharif,1010.0
+232,2005-2006,Sugarcane,Others,79.5
+233,2005-2006,Sunflower Seed,Kharif,1500.0
+234,2005-2006,Tobacco - Black Soil (F2 Gr),Others,32.0
+235,2005-2006,Tobacco - Light Soil (L2 Gr),Others,34.0
+236,2005-2006,Toria,Rabi,1680.0
+237,2005-2006,Urad,Kharif,1520.0
+238,2005-2006,Wheat,Rabi,650.0
+179,2004-2005,Arhar(Tur),Kharif,1390.0
+180,2004-2005,Bajra,Kharif,515.0
+181,2004-2005,Barley,Rabi,540.0
+182,2004-2005,Copra - Ball,Others,3750.0
+183,2004-2005,Copra - Milling,Others,3500.0
+184,2004-2005,Cotton,Kharif,1760.0
+185,2004-2005,Cotton H-4,Kharif,1960.0
+186,2004-2005,Gram,Rabi,1425.0
+187,2004-2005,Groundnut In Shell,Kharif,1500.0
+188,2004-2005,Jowar - Hybrid,Kharif,515.0
+189,2004-2005,Jute,Others,890.0
+190,2004-2005,Maize,Kharif,525.0
+191,2004-2005,Masur (Lentil),Rabi,1525.0
+192,2004-2005,Moong,Kharif,1410.0
+193,2004-2005,Nigerseed,Kharif,1180.0
+194,2004-2005,Paddy - Common,Kharif,560.0
+195,2004-2005,Paddy - Grade 'A',Kharif,590.0
+196,2004-2005,Ragi,Kharif,515.0
+197,2004-2005,Rapeseed/Mustard,Rabi,1700.0
+198,2004-2005,Safflower,Rabi,1550.0
+199,2004-2005,Sesamum,Kharif,1500.0
+200,2004-2005,Soyabean - Black,Kharif,900.0
+201,2004-2005,Soyabean - Yellow,Kharif,1000.0
+202,2004-2005,Sugarcane,Others,74.5
+203,2004-2005,Sunflower Seed,Kharif,1340.0
+204,2004-2005,Tobacco - Black Soil (F2 Gr),Others,32.0
+205,2004-2005,Tobacco - Light Soil (L2 Gr),Others,34.0
+206,2004-2005,Toria,Rabi,1665.0
+207,2004-2005,Urad,Kharif,1410.0
+208,2004-2005,Wheat,Rabi,640.0
+149,2003-2004,Arhar(Tur),Kharif,1360.0
+150,2003-2004,Bajra,Kharif,505.0
+151,2003-2004,Barley,Rabi,525.0
+152,2003-2004,Copra - Ball,Others,3570.0
+153,2003-2004,Copra - Milling,Others,3320.0
+154,2003-2004,Cotton,Kharif,1725.0
+155,2003-2004,Cotton H-4,Kharif,1825.0
+156,2003-2004,Gram,Rabi,1400.0
+157,2003-2004,Groundnut In Shell,Kharif,1400.0
+158,2003-2004,Jowar - Hybrid,Kharif,505.0
+159,2003-2004,Jute,Others,860.0
+160,2003-2004,Maize,Kharif,505.0
+161,2003-2004,Masur (Lentil),Rabi,1500.0
+162,2003-2004,Moong,Kharif,1370.0
+163,2003-2004,Nigerseed,Kharif,1155.0
+164,2003-2004,Paddy - Common,Kharif,550.0
+165,2003-2004,Paddy - Grade 'A',Kharif,580.0
+166,2003-2004,Ragi,Kharif,505.0
+167,2003-2004,Rapeseed/Mustard,Rabi,1600.0
+168,2003-2004,Safflower,Rabi,1500.0
+169,2003-2004,Sesamum,Kharif,1485.0
+170,2003-2004,Soyabean - Black,Kharif,840.0
+171,2003-2004,Soyabean - Yellow,Kharif,930.0
+172,2003-2004,Sugarcane,Others,73.0
+173,2003-2004,Sunflower Seed,Kharif,1250.0
+174,2003-2004,Tobacco - Black Soil (F2 Gr),Others,31.0
+175,2003-2004,Tobacco - Light Soil (L2 Gr),Others,33.0
+176,2003-2004,Toria,Rabi,1565.0
+177,2003-2004,Urad,Kharif,1370.0
+178,2003-2004,Wheat,Rabi,630.0
+119,2002-2003,Arhar(Tur),Kharif,1320.0
+120,2002-2003,Bajra,Kharif,485.0
+121,2002-2003,Barley,Rabi,500.0
+122,2002-2003,Copra - Ball,Others,3550.0
+123,2002-2003,Copra - Milling,Others,3300.0
+124,2002-2003,Cotton,Kharif,1675.0
+125,2002-2003,Cotton H-4,Kharif,1875.0
+126,2002-2003,Gram,Rabi,1220.0
+127,2002-2003,Groundnut In Shell,Kharif,1355.0
+128,2002-2003,Jowar - Hybrid,Kharif,485.0
+129,2002-2003,Jute,Others,850.0
+130,2002-2003,Maize,Kharif,485.0
+131,2002-2003,Masur (Lentil),Rabi,1320.0
+132,2002-2003,Moong,Kharif,1330.0
+133,2002-2003,Nigerseed,Kharif,1120.0
+134,2002-2003,Paddy - Common,Kharif,530.0
+135,2002-2003,Paddy - Grade 'A',Kharif,560.0
+136,2002-2003,Ragi,Kharif,485.0
+137,2002-2003,Rapeseed/Mustard,Rabi,1330.0
+138,2002-2003,Safflower,Rabi,1300.0
+139,2002-2003,Sesamum,Kharif,1450.0
+140,2002-2003,Soyabean - Black,Kharif,795.0
+141,2002-2003,Soyabean - Yellow,Kharif,885.0
+142,2002-2003,Sugarcane,Others,69.5
+143,2002-2003,Sunflower Seed,Kharif,1195.0
+144,2002-2003,Tobacco - Black Soil (F2 Gr),Others,28.0
+145,2002-2003,Tobacco - Light Soil (L2 Gr),Others,30.0
+146,2002-2003,Toria,Rabi,1295.0
+147,2002-2003,Urad,Kharif,1330.0
+148,2002-2003,Wheat,Rabi,620.0
+89,2001-2002,Arhar(Tur),Kharif,1320.0
+90,2001-2002,Bajra,Kharif,485.0
+91,2001-2002,Barley,Rabi,500.0
+92,2001-2002,Copra - Ball,Others,3550.0
+93,2001-2002,Copra - Milling,Others,3300.0
+94,2001-2002,Cotton,Kharif,1675.0
+95,2001-2002,Cotton H-4,Kharif,1875.0
+96,2001-2002,Gram,Rabi,1200.0
+97,2001-2002,Groundnut In Shell,Kharif,1340.0
+98,2001-2002,Jowar - Hybrid,Kharif,485.0
+99,2001-2002,Jute,Others,810.0
+100,2001-2002,Maize,Kharif,485.0
+101,2001-2002,Masur (Lentil),Rabi,1300.0
+102,2001-2002,Moong,Kharif,1320.0
+103,2001-2002,Nigerseed,Kharif,1100.0
+104,2001-2002,Paddy - Common,Kharif,530.0
+105,2001-2002,Paddy - Grade 'A',Kharif,560.0
+106,2001-2002,Ragi,Kharif,485.0
+107,2001-2002,Rapeseed/Mustard,Rabi,1300.0
+108,2001-2002,Safflower,Rabi,1300.0
+109,2001-2002,Sesamum,Kharif,1400.0
+110,2001-2002,Soyabean - Black,Kharif,795.0
+111,2001-2002,Soyabean - Yellow,Kharif,885.0
+112,2001-2002,Sugarcane,Others,62.05
+113,2001-2002,Sunflower Seed,Kharif,1185.0
+114,2001-2002,Tobacco - Black Soil (F2 Gr),Others,27.0
+115,2001-2002,Tobacco - Light Soil (L2 Gr),Others,29.0
+116,2001-2002,Toria,Rabi,1265.0
+117,2001-2002,Urad,Kharif,1320.0
+118,2001-2002,Wheat,Rabi,620.0
+59,2000-2001,Arhar(Tur),Kharif,1200.0
+60,2000-2001,Bajra,Kharif,445.0
+61,2000-2001,Barley,Rabi,500.0
+62,2000-2001,Copra - Ball,Others,3500.0
+63,2000-2001,Copra - Milling,Others,3250.0
+64,2000-2001,Cotton,Kharif,1625.0
+65,2000-2001,Cotton H-4,Kharif,1825.0
+66,2000-2001,Gram,Rabi,1100.0
+67,2000-2001,Groundnut In Shell,Kharif,1220.0
+68,2000-2001,Jowar - Hybrid,Kharif,445.0
+69,2000-2001,Jute,Others,785.0
+70,2000-2001,Maize,Kharif,445.0
+71,2000-2001,Masur (Lentil),Rabi,1200.0
+72,2000-2001,Moong,Kharif,1200.0
+73,2000-2001,Nigerseed,Kharif,1025.0
+74,2000-2001,Paddy - Common,Kharif,510.0
+75,2000-2001,Paddy - Grade 'A',Kharif,540.0
+76,2000-2001,Ragi,Kharif,445.0
+77,2000-2001,Rapeseed/Mustard,Rabi,1200.0
+78,2000-2001,Safflower,Rabi,1200.0
+79,2000-2001,Sesamum,Kharif,1300.0
+80,2000-2001,Soyabean - Black,Kharif,775.0
+81,2000-2001,Soyabean - Yellow,Kharif,865.0
+82,2000-2001,Sugarcane,Others,59.5
+83,2000-2001,Sunflower Seed,Kharif,1170.0
+84,2000-2001,Tobacco - Black Soil (F2 Gr),Others,26.0
+85,2000-2001,Tobacco - Light Soil (L2 Gr),Others,28.0
+86,2000-2001,Toria,Rabi,1165.0
+87,2000-2001,Urad,Kharif,1200.0
+88,2000-2001,Wheat,Rabi,610.0
+30,1999-2000,Arhar(Tur),Kharif,1105.0
+31,1999-2000,Bajra,Kharif,415.0
+32,1999-2000,Barley,Rabi,430.0
+33,1999-2000,Copra - Ball,Others,3325.0
+34,1999-2000,Copra - Milling,Others,3100.0
+35,1999-2000,Cotton,Kharif,1575.0
+36,1999-2000,Cotton H-4,Kharif,1775.0
+37,1999-2000,Gram,Rabi,1015.0
+38,1999-2000,Groundnut In Shell,Kharif,1155.0
+39,1999-2000,Jowar - Hybrid,Kharif,415.0
+40,1999-2000,Jute,Others,750.0
+41,1999-2000,Maize,Kharif,415.0
+42,1999-2000,Moong,Kharif,1105.0
+43,1999-2000,Nigerseed,Kharif,915.0
+44,1999-2000,Paddy - Common,Kharif,490.0
+45,1999-2000,Paddy - Grade 'A',Kharif,520.0
+46,1999-2000,Ragi,Kharif,415.0
+47,1999-2000,Rapeseed/Mustard,Rabi,1100.0
+48,1999-2000,Safflower,Rabi,1100.0
+49,1999-2000,Sesamum,Kharif,1205.0
+50,1999-2000,Soyabean - Black,Kharif,755.0
+51,1999-2000,Soyabean - Yellow,Kharif,845.0
+52,1999-2000,Sugarcane,Others,56.1
+53,1999-2000,Sunflower Seed,Kharif,1155.0
+54,1999-2000,Tobacco - Black Soil (F2 Gr),Others,25.0
+55,1999-2000,Tobacco - Light Soil (L2 Gr),Others,27.0
+56,1999-2000,Toria,Rabi,1065.0
+57,1999-2000,Urad,Kharif,1105.0
+58,1999-2000,Wheat,Rabi,580.0
+1,1998-1999,Arhar(Tur),Kharif,960.0
+2,1998-1999,Bajra,Kharif,390.0
+3,1998-1999,Barley,Rabi,385.0
+4,1998-1999,Copra - Ball,Others,3125.0
+5,1998-1999,Copra - Milling,Others,2900.0
+6,1998-1999,Cotton,Kharif,1440.0
+7,1998-1999,Cotton H-4,Kharif,1650.0
+8,1998-1999,Gram,Rabi,895.0
+9,1998-1999,Groundnut In Shell,Kharif,1040.0
+10,1998-1999,Jowar - Hybrid,Kharif,390.0
+11,1998-1999,Jute,Others,650.0
+12,1998-1999,Maize,Kharif,390.0
+13,1998-1999,Moong,Kharif,960.0
+14,1998-1999,Nigerseed,Kharif,850.0
+15,1998-1999,Paddy - Common,Kharif,440.0
+16,1998-1999,Paddy - Grade 'A',Kharif,470.0
+17,1998-1999,Ragi,Kharif,390.0
+18,1998-1999,Rapeseed/Mustard,Rabi,1000.0
+19,1998-1999,Safflower,Rabi,990.0
+20,1998-1999,Sesamum,Kharif,1060.0
+21,1998-1999,Soyabean - Black,Kharif,705.0
+22,1998-1999,Soyabean - Yellow,Kharif,795.0
+23,1998-1999,Sugarcane,Others,52.7
+24,1998-1999,Sunflower Seed,Kharif,1060.0
+25,1998-1999,Tobacco - Black Soil (F2 Gr),Others,22.5
+26,1998-1999,Tobacco - Light Soil (L2 Gr),Others,25.5
+27,1998-1999,Toria,Rabi,965.0
+28,1998-1999,Urad,Kharif,960.0
+29,1998-1999,Wheat,Rabi,550.0

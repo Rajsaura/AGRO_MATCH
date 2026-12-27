@@ -1,0 +1,39 @@
+lgd_district_code,lgd_district_name,alternate_source_names,census_2001_code,census_2011_code,harmonized_parent_lgd_code,harmonized_parent_name,is_post_2019_split,formation_date_note,pre_2010_split_note,is_urban_chennai,in_des_apy,in_upag_apy,in_lus_area_under_crops,in_lus_crop_wise_irrigated_area,in_lus_sources_of_irrigation
+568,Chennai,,2,603,568,Chennai,False,pre_2010,,True,True,True,True,True,True
+569,Coimbatore,,12,632,569,Coimbatore,False,pre_2010,,False,True,True,True,True,True
+570,Cuddalore,,18,617,570,Cuddalore,False,pre_2010,,False,True,True,True,True,True
+571,Dharmapuri,,5,630,571,Dharmapuri,False,pre_2010,,False,True,True,True,True,True
+572,Dindigul,,13,612,572,Dindigul,False,pre_2010,,False,True,True,True,True,True
+573,Erode,,10,610,573,Erode,False,pre_2010,,False,True,True,True,True,True
+574,Kanchipuram,Kancheepuram,3,604,574,Kanchipuram,False,pre_2010,,False,True,True,True,True,True
+730,Chengalpattu,,,0,574,Kanchipuram,True,2019-11-29,,False,True,True,True,True,True
+575,Kanniyakumari,,30,629,575,Kanniyakumari,False,pre_2010,,False,True,True,True,True,True
+576,Karur,,14,613,576,Karur,False,pre_2010,,False,True,True,True,True,True
+577,Krishnagiri,,5,631,577,Krishnagiri,False,pre_2010,,False,True,True,True,True,True
+578,Madurai,,24,623,578,Madurai,False,pre_2010,,False,True,True,True,True,True
+579,Nagapattinam,,19,618,579,Nagapattinam,False,pre_2010,,False,True,True,True,True,True
+735,Mayiladuthurai,,,0,579,Nagapattinam,True,2020-03-24,,False,True,True,True,True,True
+580,Namakkal,,9,609,580,Namakkal,False,pre_2010,,False,True,True,True,True,True
+581,Perambalur,,16,615,581,Perambalur,False,pre_2010,,False,True,True,True,True,True
+582,Pudukkottai,,22,621,582,Pudukkottai,False,pre_2010,,False,True,True,True,True,True
+583,Ramanathapuram,,27,626,583,Ramanathapuram,False,pre_2010,,False,True,True,True,True,True
+584,Salem,,8,608,584,Salem,False,pre_2010,,False,True,True,True,True,True
+585,Sivaganga,,23,622,585,Sivaganga,False,pre_2010,,False,True,True,True,True,True
+586,Thanjavur,,21,620,586,Thanjavur,False,pre_2010,,False,True,True,True,True,True
+587,The Nilgiris,,11,611,587,The Nilgiris,False,pre_2010,,False,True,True,True,True,True
+588,Theni,,25,624,588,Theni,False,pre_2010,,False,True,True,True,True,True
+589,Thiruvallur,,1,602,589,Thiruvallur,False,pre_2010,,False,True,True,True,True,True
+590,Thiruvarur,,20,619,590,Thiruvarur,False,pre_2010,,False,True,True,True,True,True
+591,Tiruchirappalli,,15,614,591,Tiruchirappalli,False,pre_2010,,False,True,True,True,True,True
+592,Tirunelveli,,29,628,592,Tirunelveli,False,pre_2010,,False,True,True,True,True,True
+733,Tenkasi,,,0,592,Tirunelveli,True,2019-11-22,,False,True,True,True,True,True
+593,Tiruvannamalai,,6,606,593,Tiruvannamalai,False,pre_2010,,False,True,True,True,True,True
+594,Tuticorin,Thoothukkudi,28,627,594,Tuticorin,False,pre_2010,,False,True,True,True,True,True
+595,Vellore,,4,605,595,Vellore,False,pre_2010,,False,True,True,True,True,True
+731,Ranipet,,,0,595,Vellore,True,2019-11-29,,False,True,True,True,True,True
+732,Tirupathur,,,0,595,Vellore,True,2019-11-29,,False,True,True,True,True,True
+596,Villupuram,Viluppuram,7,607,596,Villupuram,False,pre_2010,,False,True,True,True,True,True
+729,Kallakurichi,,,0,596,Villupuram,True,2019-11-26,,False,True,True,True,True,True
+597,Virudhunagar,,26,625,597,Virudhunagar,False,pre_2010,,False,True,True,True,True,True
+610,Ariyalur,,17,616,610,Ariyalur,False,pre_2010,Split from Perambalur (2007-11-19); present throughout 2009-10+,False,True,True,True,True,True
+634,Tiruppur,,,633,634,Tiruppur,False,pre_2010,Multi-parent split from Coimbatore & Erode (2009-10-24); reason panel starts 2009-10,False,True,True,True,True,True

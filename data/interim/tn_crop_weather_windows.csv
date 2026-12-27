@@ -1,0 +1,18 @@
+canonical_crop_code,canonical_crop_name,window_key,season_start,season_end,veg_stage,flower_stage,t_base_c,note
+0101,Rice,annual_merged,06-01 (Y+0),05-31 (Y+1),06-01(Y+0) to 10-31(Y+0),11-01(Y+0) to 02-28(Y+1),10.0,Pre-2017 DES merges Kuruvai+Samba+Thaladi+Navarai into 1 row; full agri-year window (main NE monsoon flower window)
+0101,Rice,Kharif,06-01 (Y+0),09-30 (Y+0),06-01(Y+0) to 07-31(Y+0),08-01(Y+0) to 09-30(Y+0),10.0,TN Kuruvai / Autumn paddy (Jun-Sep)
+0101,Rice,Rabi,10-01 (Y+0),02-28 (Y+1),10-01(Y+0) to 11-30(Y+0),12-01(Y+0) to 01-31(Y+1),10.0,TN Samba/Thaladi / Winter paddy (Oct-Feb; NE monsoon dominant)
+0101,Rice,Summer,01-01 (Y+1),05-31 (Y+1),01-01(Y+1) to 02-28(Y+1),03-01(Y+1) to 04-30(Y+1),10.0,TN Navarai / Summer paddy (Jan-May)
+1001,Groundnut,Kharif,06-01 (Y+0),10-31 (Y+0),06-01(Y+0) to 07-31(Y+0),08-01(Y+0) to 09-30(Y+0),10.0,TN rainfed/irrigated Kharif groundnut (Jun-Oct)
+1001,Groundnut,Rabi,11-01 (Y+0),03-31 (Y+1),11-01(Y+0) to 12-31(Y+0),01-01(Y+1) to 02-28(Y+1),10.0,TN Margazhi/Thai pattam groundnut (Nov-Mar)
+1001,Groundnut,Whole Year,06-01 (Y+0),05-31 (Y+1),06-01(Y+0) to 10-31(Y+0),11-01(Y+0) to 02-28(Y+1),10.0,DES Whole Year groundnut reporting
+0104,Maize,Kharif,06-01 (Y+0),10-31 (Y+0),06-01(Y+0) to 07-31(Y+0),08-01(Y+0) to 09-30(Y+0),10.0,TN Kharif maize (Jun-Oct)
+0104,Maize,Rabi,10-01 (Y+0),02-28 (Y+1),10-01(Y+0) to 11-30(Y+0),12-01(Y+0) to 01-31(Y+1),10.0,TN Rabi/Purattasi maize (Oct-Feb)
+0104,Maize,Whole Year,06-01 (Y+0),05-31 (Y+1),06-01(Y+0) to 10-31(Y+0),11-01(Y+0) to 02-28(Y+1),10.0,DES Whole Year maize reporting
+0105,Ragi,Kharif,06-01 (Y+0),10-31 (Y+0),06-01(Y+0) to 07-31(Y+0),08-01(Y+0) to 09-30(Y+0),10.0,TN Kharif ragi (Jun-Oct)
+0105,Ragi,Rabi,10-01 (Y+0),02-28 (Y+1),10-01(Y+0) to 11-30(Y+0),12-01(Y+0) to 01-31(Y+1),10.0,TN Rabi/rainfed ragi (Oct-Feb)
+0105,Ragi,Whole Year,06-01 (Y+0),05-31 (Y+1),06-01(Y+0) to 10-31(Y+0),11-01(Y+0) to 02-28(Y+1),10.0,DES Whole Year ragi reporting
+0401,Sugarcane,Whole Year,06-01 (Y+0),05-31 (Y+1),06-01(Y+0) to 11-30(Y+0),12-01(Y+0) to 03-31(Y+1),12.0,"12-month sugarcane (veg=grand growth Jun-Nov, flw=maturity/ripening Dec-Mar)"
+1101,Cotton(Lint),Kharif,06-01 (Y+0),11-30 (Y+0),06-01(Y+0) to 08-31(Y+0),09-01(Y+0) to 10-31(Y+0),10.0,TN Kharif cotton (Jun-Nov; boll formation Sep-Oct)
+1101,Cotton(Lint),Rabi,09-15 (Y+0),03-15 (Y+1),09-15(Y+0) to 11-15(Y+0),11-16(Y+0) to 01-31(Y+1),10.0,TN Winter-irrigated/NE monsoon cotton (mid-Sep to mid-Mar)
+1101,Cotton(Lint),Whole Year,06-01 (Y+0),05-31 (Y+1),06-01(Y+0) to 11-30(Y+0),12-01(Y+0) to 03-31(Y+1),10.0,DES Whole Year cotton reporting

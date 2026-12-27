@@ -1,0 +1,177 @@
+[
+  {
+    "alias": "des_apy",
+    "resource_id": "f980409d-49a2-42ae-9eb0-182365005c04",
+    "expected_rows": 29051,
+    "fetched_rows": 29051,
+    "columns": [
+      "id",
+      "year",
+      "state_name",
+      "state_code",
+      "district_name",
+      "district_code",
+      "crop_name",
+      "crop_code",
+      "crop_type",
+      "season",
+      "area",
+      "area_unit",
+      "production",
+      "production_unit",
+      "yield",
+      "yield_unit"
+    ],
+    "file_bytes": 3677051,
+    "alt_state_matches": [
+      {
+        "state_name": "Tamil Nadu",
+        "state_code": "33",
+        "cnt": 29051
+      }
+    ],
+    "query_filter": "LOWER(state_name) = 'tamil nadu' OR state_code IN ('33', '33.0')"
+  },
+  {
+    "alias": "upag_apy",
+    "resource_id": "6f70d961-3a4f-4caa-b08f-f72f708791e1",
+    "expected_rows": 9870,
+    "fetched_rows": 9870,
+    "columns": [
+      "id",
+      "year",
+      "state_name",
+      "state_code",
+      "district_name",
+      "district_code",
+      "season",
+      "crop_category",
+      "crop_name",
+      "crop_code",
+      "area",
+      "production",
+      "yield"
+    ],
+    "file_bytes": 920867,
+    "alt_state_matches": [
+      {
+        "state_name": "Tamil Nadu",
+        "state_code": "33",
+        "cnt": 9870
+      }
+    ],
+    "query_filter": "LOWER(state_name) = 'tamil nadu' OR state_code IN ('33', '33.0')"
+  },
+  {
+    "alias": "lgd_districts",
+    "resource_id": "19df978a-675e-4ff5-8015-d0e1de447319",
+    "expected_rows": 38,
+    "fetched_rows": 38,
+    "columns": [
+      "id",
+      "district_name",
+      "district_code",
+      "census_2001_district_code",
+      "census_2011_district_code",
+      "state_name",
+      "state_code"
+    ],
+    "file_bytes": 1644,
+    "alt_state_matches": [
+      {
+        "state_name": "Tamil Nadu",
+        "state_code": "33",
+        "cnt": 38
+      }
+    ],
+    "query_filter": "LOWER(state_name) = 'tamil nadu' OR state_code IN ('33', '33.0')"
+  },
+  {
+    "alias": "lus_area_under_crops",
+    "resource_id": "adbda590-ac79-448f-95ff-2c455c538288",
+    "expected_rows": 66044,
+    "fetched_rows": 66044,
+    "columns": [
+      "id",
+      "year",
+      "state_name",
+      "state_code",
+      "district_name",
+      "district_code",
+      "area_category",
+      "food_category",
+      "crop_type",
+      "sub_crop_type",
+      "crop_name",
+      "crop_code",
+      "season",
+      "area"
+    ],
+    "file_bytes": 7951187,
+    "alt_state_matches": [
+      {
+        "state_name": "Tamil Nadu",
+        "state_code": "33",
+        "cnt": 66044
+      }
+    ],
+    "query_filter": "LOWER(state_name) = 'tamil nadu' OR state_code IN ('33', '33.0')"
+  },
+  {
+    "alias": "lus_crop_wise_irrigated_area",
+    "resource_id": "0fb99c18-a1f7-46f0-b40d-ddffca021319",
+    "expected_rows": 33440,
+    "fetched_rows": 33440,
+    "columns": [
+      "id",
+      "year",
+      "state_name",
+      "state_code",
+      "district_name",
+      "district_code",
+      "food_category",
+      "crop_type",
+      "sub_crop_type",
+      "crop_name",
+      "crop_code",
+      "season",
+      "area"
+    ],
+    "file_bytes": 3883876,
+    "alt_state_matches": [
+      {
+        "state_name": "Tamil Nadu",
+        "state_code": "33",
+        "cnt": 33440
+      }
+    ],
+    "query_filter": "LOWER(state_name) = 'tamil nadu' OR state_code IN ('33', '33.0')"
+  },
+  {
+    "alias": "lus_sources_of_irrigation",
+    "resource_id": "ef174105-0886-45f2-bd0d-679c45e05845",
+    "expected_rows": 10032,
+    "fetched_rows": 10032,
+    "columns": [
+      "id",
+      "year",
+      "state_name",
+      "state_code",
+      "district_name",
+      "district_code",
+      "irrigated_area_type",
+      "area_classification",
+      "area_sub_classification",
+      "irrigated_area"
+    ],
+    "file_bytes": 895181,
+    "alt_state_matches": [
+      {
+        "state_name": "Tamil Nadu",
+        "state_code": "33",
+        "cnt": 10032
+      }
+    ],
+    "query_filter": "LOWER(state_name) = 'tamil nadu' OR state_code IN ('33', '33.0')"
+  }
+]

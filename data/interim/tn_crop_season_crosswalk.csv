@@ -1,0 +1,237 @@
+source,raw_crop_code,raw_crop_name,raw_season,canonical_crop_code,canonical_crop_name,canonical_season,code_mapping_note,season_mapping_note,has_direct_lus_irrig_series
+LUS_AREA,,Other Dry Fruits,,,Other Dry Fruits,All Season,exact,raw_season_missing_annual_crop,False
+DES,101.0,Rice,Kharif,0101,Rice,Kharif,exact,exact,True
+DES,101.0,Rice,Autumn,0101,Rice,Kharif,exact,tn_autumn_equals_upag_kharif,True
+DES,101.0,Rice,Winter,0101,Rice,Rabi,exact,tn_winter_equals_upag_rabi,True
+DES,101.0,Rice,Summer,0101,Rice,Summer,exact,exact,True
+LUS_AREA,101.0,Rice,Autumn,0101,Rice,Kharif,exact,tn_autumn_equals_upag_kharif,True
+LUS_AREA,101.0,Rice,Winter,0101,Rice,Rabi,exact,tn_winter_equals_upag_rabi,True
+LUS_AREA,101.0,Rice,Summer,0101,Rice,Summer,exact,exact,True
+LUS_IRRIG,101.0,Rice,Autumn,0101,Rice,Kharif,exact,tn_autumn_equals_upag_kharif,True
+LUS_IRRIG,101.0,Rice,Kharif,0101,Rice,Kharif,exact,exact,True
+LUS_IRRIG,101.0,Rice,Winter,0101,Rice,Rabi,exact,tn_winter_equals_upag_rabi,True
+LUS_IRRIG,101.0,Rice,Summer,0101,Rice,Summer,exact,exact,True
+UPAG,0101,Rice,Kharif,0101,Rice,Kharif,exact,exact,True
+UPAG,0101,Rice,Rabi,0101,Rice,Rabi,exact,exact,True
+UPAG,0101,Rice,Summer,0101,Rice,Summer,exact,exact,True
+DES,102.0,Jowar,Kharif,0102,Jowar,Kharif,exact,exact,True
+DES,102.0,Jowar,Rabi,0102,Jowar,Rabi,exact,exact,True
+DES,102.0,Jowar,Whole Year,0102,Jowar,Whole Year,exact,exact,True
+LUS_AREA,102.0,Jowar,Kharif,0102,Jowar,Kharif,exact,exact,True
+LUS_AREA,102.0,Jowar,Rabi,0102,Jowar,Rabi,exact,exact,True
+LUS_IRRIG,102.0,Jowar,Kharif,0102,Jowar,Kharif,exact,exact,True
+LUS_IRRIG,102.0,Jowar,Rabi,0102,Jowar,Rabi,exact,exact,True
+LUS_IRRIG,102.0,Jowar,Summer,0102,Jowar,Summer,exact,exact,True
+UPAG,0102,Jowar,Kharif,0102,Jowar,Kharif,exact,exact,True
+UPAG,0102,Jowar,Rabi,0102,Jowar,Rabi,exact,exact,True
+DES,103.0,Bajra,Kharif,0103,Bajra,Kharif,exact,exact,True
+DES,103.0,Bajra,Rabi,0103,Bajra,Rabi,exact,exact,True
+DES,103.0,Bajra,Whole Year,0103,Bajra,Whole Year,exact,exact,True
+LUS_AREA,103.0,Bajra,,0103,Bajra,All Season,exact,raw_season_missing_annual_crop,True
+LUS_IRRIG,103.0,Bajra,,0103,Bajra,All Season,exact,raw_season_missing_annual_crop,True
+UPAG,0103,Bajra,Kharif,0103,Bajra,Kharif,exact,exact,True
+UPAG,0103,Bajra,Rabi,0103,Bajra,Rabi,exact,exact,True
+DES,104.0,Maize,Kharif,0104,Maize,Kharif,exact,exact,True
+DES,104.0,Maize,Rabi,0104,Maize,Rabi,exact,exact,True
+DES,104.0,Maize,Whole Year,0104,Maize,Whole Year,exact,exact,True
+LUS_AREA,104.0,Maize,,0104,Maize,All Season,exact,raw_season_missing_annual_crop,True
+LUS_IRRIG,104.0,Maize,,0104,Maize,All Season,exact,raw_season_missing_annual_crop,True
+UPAG,0104,Maize,Kharif,0104,Maize,Kharif,exact,exact,True
+UPAG,0104,Maize,Rabi,0104,Maize,Rabi,exact,exact,True
+DES,105.0,Ragi,Kharif,0105,Ragi,Kharif,exact,exact,True
+DES,105.0,Ragi,Rabi,0105,Ragi,Rabi,exact,exact,True
+DES,105.0,Ragi,Whole Year,0105,Ragi,Whole Year,exact,exact,True
+LUS_AREA,105.0,Ragi,,0105,Ragi,All Season,exact,raw_season_missing_annual_crop,True
+LUS_IRRIG,105.0,Ragi,,0105,Ragi,All Season,exact,raw_season_missing_annual_crop,True
+UPAG,0105,Ragi,Kharif,0105,Ragi,Kharif,exact,exact,True
+UPAG,0105,Ragi,Rabi,0105,Ragi,Rabi,exact,exact,True
+DES,106.0,Wheat,Kharif,0106,Wheat,Kharif,exact,exact,True
+DES,106.0,Wheat,Rabi,0106,Wheat,Rabi,exact,exact,True
+LUS_AREA,106.0,Wheat,,0106,Wheat,All Season,exact,raw_season_missing_annual_crop,True
+LUS_IRRIG,106.0,Wheat,,0106,Wheat,All Season,exact,raw_season_missing_annual_crop,True
+UPAG,0106,Wheat,Rabi,0106,Wheat,Rabi,exact,exact,True
+LUS_AREA,107.0,Barley,,0107,Barley,All Season,exact,raw_season_missing_annual_crop,False
+LUS_IRRIG,107.0,Barley,,0107,Barley,All Season,exact,raw_season_missing_annual_crop,False
+DES,108.0,Small Millets,Kharif,0108,Small Millets,Kharif,exact,exact,False
+DES,108.0,Small Millets,Rabi,0108,Small Millets,Rabi,exact,exact,False
+DES,108.0,Small Millets,Whole Year,0108,Small Millets,Whole Year,exact,exact,False
+UPAG,0108,Small Millets,Kharif,0108,Small Millets,Kharif,exact,exact,False
+UPAG,0108,Small Millets,Rabi,0108,Small Millets,Rabi,exact,exact,False
+DES,188.0,Other Cereals,Kharif,0188,Other Cereals and Millets,Kharif,exact,exact,True
+DES,188.0,Other Cereals,Rabi,0188,Other Cereals and Millets,Rabi,exact,exact,True
+LUS_AREA,188.0,Other Cereals and Millets,Kharif,0188,Other Cereals and Millets,Kharif,exact,exact,True
+LUS_AREA,188.0,Other Cereals and Millets,Rabi,0188,Other Cereals and Millets,Rabi,exact,exact,True
+LUS_IRRIG,188.0,Other Cereals and Millets,Kharif,0188,Other Cereals and Millets,Kharif,exact,exact,True
+LUS_IRRIG,188.0,Other Cereals and Millets,Rabi,0188,Other Cereals and Millets,Rabi,exact,exact,True
+LUS_IRRIG,188.0,Other Cereals and Millets,Summer,0188,Other Cereals and Millets,Summer,exact,exact,True
+DES,201.0,Gram,Rabi,0201,Gram,Rabi,exact,exact,True
+DES,201.0,Gram,Whole Year,0201,Gram,Whole Year,exact,exact,True
+LUS_AREA,201.0,Gram,,0201,Gram,All Season,exact,raw_season_missing_annual_crop,True
+LUS_IRRIG,201.0,Gram,,0201,Gram,All Season,exact,raw_season_missing_annual_crop,True
+UPAG,0201,Gram,Rabi,0201,Gram,Rabi,exact,exact,True
+DES,202.0,Arhar/Tur,Kharif,0202,Arhar/Tur,Kharif,exact,exact,True
+DES,202.0,Arhar/Tur,Rabi,0202,Arhar/Tur,Rabi,exact,exact,True
+DES,202.0,Arhar/Tur,Whole Year,0202,Arhar/Tur,Whole Year,exact,exact,True
+LUS_AREA,202.0,Arhar(Tur),,0202,Arhar/Tur,All Season,exact,raw_season_missing_annual_crop,True
+LUS_IRRIG,202.0,Arhar(Tur),,0202,Arhar/Tur,All Season,exact,raw_season_missing_annual_crop,True
+UPAG,0202,Tur,Kharif,0202,Arhar/Tur,Kharif,exact,exact,True
+UPAG,0202,Tur,Rabi,0202,Arhar/Tur,Rabi,exact,exact,True
+DES,203.0,Urad,Kharif,0203,Urad,Kharif,exact,exact,False
+DES,203.0,Urad,Rabi,0203,Urad,Rabi,exact,exact,False
+DES,203.0,Urad,Whole Year,0203,Urad,Whole Year,exact,exact,False
+UPAG,0203,Urad,Kharif,0203,Urad,Kharif,exact,exact,False
+UPAG,0203,Urad,Rabi,0203,Urad,Rabi,exact,exact,False
+DES,204.0,Moong(Green Gram),Kharif,0204,Moong(Green Gram),Kharif,exact,exact,False
+DES,204.0,Moong(Green Gram),Rabi,0204,Moong(Green Gram),Rabi,exact,exact,False
+DES,204.0,Moong(Green Gram),Whole Year,0204,Moong(Green Gram),Whole Year,exact,exact,False
+UPAG,0204,Moong,Kharif,0204,Moong(Green Gram),Kharif,exact,exact,False
+UPAG,0204,Moong,Rabi,0204,Moong(Green Gram),Rabi,exact,exact,False
+DES,205.0,Masoor,Kharif,0205,Masoor/Lentil,Kharif,exact,exact,False
+UPAG,0205,Lentil,Kharif,0205,Masoor/Lentil,Kharif,exact,exact,False
+DES,206.0,Horse-Gram,Kharif,0206,Horse-Gram,Kharif,exact,exact,False
+DES,206.0,Horse-Gram,Rabi,0206,Horse-Gram,Rabi,exact,exact,False
+DES,206.0,Horse-Gram,Whole Year,0206,Horse-Gram,Whole Year,exact,exact,False
+DES,288.0,Cowpea(Lobia),Kharif,0288,Cowpea(Lobia),Kharif,exact,exact,False
+DES,288.0,Cowpea(Lobia),Rabi,0288,Cowpea(Lobia),Rabi,exact,exact,False
+DES,288.0,Other Kharif Pulses,Kharif,0288,Other Pulses,Kharif,exact,exact,True
+DES,288.0,Other Rabi Pulses,Rabi,0288,Other Pulses,Rabi,exact,exact,True
+DES,288.0,Other Kharif Pulses,Rabi,0288,Other Pulses,Rabi,exact,exact,True
+LUS_AREA,288.0,Other Pulses,Kharif,0288,Other Pulses,Kharif,exact,exact,True
+LUS_AREA,288.0,Other Pulses,Rabi,0288,Other Pulses,Rabi,exact,exact,True
+LUS_AREA,288.0,Other Pulses,Summer,0288,Other Pulses,Summer,exact,exact,True
+LUS_IRRIG,288.0,Other Pulses,Kharif,0288,Other Pulses,Kharif,exact,exact,True
+LUS_IRRIG,288.0,Other Pulses,Rabi,0288,Other Pulses,Rabi,exact,exact,True
+LUS_IRRIG,288.0,Other Pulses,Summer,0288,Other Pulses,Summer,exact,exact,True
+UPAG,,Other Pulses,Kharif,0288,Other Pulses,Kharif,imputed_to_0288_other_pulses,exact,True
+UPAG,,Other Pulses,Rabi,0288,Other Pulses,Rabi,imputed_to_0288_other_pulses,exact,True
+DES,401.0,Sugarcane,Whole Year,0401,Sugarcane,Whole Year,exact,exact_whole_year,True
+LUS_AREA,401.0,Sugarcane,,0401,Sugarcane,All Season,exact,raw_season_missing_annual_crop,True
+LUS_IRRIG,401.0,Sugarcane,,0401,Sugarcane,All Season,exact,raw_season_missing_annual_crop,True
+UPAG,0401,Sugarcane,Kharif,0401,Sugarcane,Whole Year,exact,upag_kharif_mapped_to_des_whole_year,True
+LUS_AREA,488.0,Other Sugar,,0488,Other Sugar,All Season,exact,raw_season_missing_annual_crop,False
+DES,501.0,Black Pepper,Whole Year,0501,Black Pepper,Whole Year,exact,exact,False
+LUS_AREA,501.0,Black pepper,,0501,Black Pepper,All Season,exact,raw_season_missing_annual_crop,False
+DES,502.0,Dry Chillies,Whole Year,0502,Dry Chillies,Whole Year,exact,exact,False
+LUS_AREA,502.0,Chillies,,0502,Dry Chillies,All Season,exact,raw_season_missing_annual_crop,False
+DES,503.0,Ginger,Whole Year,0503,Ginger,Whole Year,exact,exact,False
+LUS_AREA,503.0,Ginger,,0503,Ginger,All Season,exact,raw_season_missing_annual_crop,False
+DES,504.0,Turmeric,Whole Year,0504,Turmeric,Whole Year,exact,exact,False
+LUS_AREA,504.0,Turmeric,,0504,Turmeric,All Season,exact,raw_season_missing_annual_crop,False
+DES,506.0,Cardamom,Whole Year,0506,Cardamom,Whole Year,exact,exact,False
+LUS_AREA,505.0,Cardamom,,0506,Cardamom,All Season,fixed_lus_code_0505_to_des_0506_cardamom,raw_season_missing_annual_crop,False
+DES,507.0,Arecanut,Whole Year,0507,Arecanut,Whole Year,exact,exact,False
+LUS_AREA,507.0,Betulnet,,0507,Arecanut,All Season,exact,raw_season_missing_annual_crop,False
+DES,508.0,Garlic,Whole Year,0508,Garlic,Whole Year,exact,exact,False
+LUS_AREA,508.0,Garlic,,0508,Garlic,All Season,exact,raw_season_missing_annual_crop,False
+DES,509.0,Coriander,Whole Year,0509,Coriander,Whole Year,exact,exact,False
+LUS_AREA,509.0,Coriander,,0509,Coriander,All Season,exact,raw_season_missing_annual_crop,False
+LUS_AREA,588.0,Other Condiments and Spices,,0588,Other Condiments and Spices,All Season,exact,raw_season_missing_annual_crop,False
+LUS_AREA,601.0,Mango,,0601,Mango,All Season,exact,raw_season_missing_annual_crop,False
+LUS_AREA,605.0,Citrus Fruits,,0605,Citrus Fruits,All Season,exact,raw_season_missing_annual_crop,False
+DES,606.0,Banana,Whole Year,0606,Banana,Whole Year,exact,exact,False
+LUS_AREA,606.0,Banana,,0606,Banana,All Season,exact,raw_season_missing_annual_crop,False
+LUS_AREA,607.0,Grapes,,0607,Grapes,All Season,exact,raw_season_missing_annual_crop,False
+LUS_AREA,609.0,Apple,,0609,Apple,All Season,exact,raw_season_missing_annual_crop,False
+LUS_AREA,615.0,Papaya,,0615,Papaya,All Season,exact,raw_season_missing_annual_crop,False
+DES,619.0,Cashewnut,Whole Year,0619,Cashewnut,Whole Year,exact,exact,False
+LUS_AREA,619.0,Cashewnut,,0619,Cashewnut,All Season,exact,raw_season_missing_annual_crop,False
+LUS_AREA,688.0,Other Fruits,,0688,Other Fruits,All Season,exact,raw_season_missing_annual_crop,False
+LUS_AREA,688.0,Pome Fruits,,0688,Pome Fruits,All Season,exact,raw_season_missing_annual_crop,False
+DES,701.0,Potato,Kharif,0701,Potato,Kharif,exact,exact,False
+DES,701.0,Potato,Rabi,0701,Potato,Rabi,exact,exact,False
+DES,701.0,Potato,Whole Year,0701,Potato,Whole Year,exact,exact,False
+LUS_AREA,701.0,Potato,,0701,Potato,All Season,exact,raw_season_missing_annual_crop,False
+DES,702.0,Tapioca,Whole Year,0702,Tapioca,Whole Year,exact,exact,False
+LUS_AREA,702.0,Tapioca,,0702,Tapioca,All Season,exact,raw_season_missing_annual_crop,False
+DES,703.0,Sweet Potato,Whole Year,0703,Sweet Potato,Whole Year,exact,exact,False
+LUS_AREA,703.0,Sweet Potato,,0703,Sweet Potato,All Season,exact,raw_season_missing_annual_crop,False
+DES,708.0,Onion,Kharif,0708,Onion,Kharif,exact,exact,False
+DES,708.0,Onion,Rabi,0708,Onion,Rabi,exact,exact,False
+DES,708.0,Onion,Whole Year,0708,Onion,Whole Year,exact,exact,False
+LUS_AREA,708.0,Onion,,0708,Onion,All Season,exact,raw_season_missing_annual_crop,False
+LUS_AREA,788.0,Other Vegetables,,0788,Other Vegetables,All Season,exact,raw_season_missing_annual_crop,False
+LUS_AREA,788.0,Other Vegetables,Kharif,0788,Other Vegetables,Kharif,exact,exact,False
+LUS_AREA,788.0,Other Vegetables,Rabi,0788,Other Vegetables,Rabi,exact,exact,False
+LUS_AREA,801.0,Other Food Crops,,0801,Other Food Crops,All Season,exact,raw_season_missing_annual_crop,True
+LUS_IRRIG,801.0,Other Food Crops,,0801,Other Food Crops,All Season,exact,raw_season_missing_annual_crop,True
+DES,1001.0,Groundnut,Kharif,1001,Groundnut,Kharif,exact,exact,True
+DES,1001.0,Groundnut,Rabi,1001,Groundnut,Rabi,exact,exact,True
+DES,1001.0,Groundnut,Whole Year,1001,Groundnut,Whole Year,exact,exact,True
+LUS_AREA,1001.0,Groundnut,,1001,Groundnut,All Season,exact,raw_season_missing_annual_crop,True
+LUS_IRRIG,1001.0,Groundnut,,1001,Groundnut,All Season,exact,raw_season_missing_annual_crop,True
+UPAG,1001,Groundnut,Kharif,1001,Groundnut,Kharif,exact,exact,True
+UPAG,1001,Groundnut,Rabi,1001,Groundnut,Rabi,exact,exact,True
+DES,1002.0,Castor Seed,Kharif,1002,Castor Seed,Kharif,exact,exact,False
+DES,1002.0,Castor Seed,Whole Year,1002,Castor Seed,Whole Year,exact,exact,False
+LUS_AREA,1002.0,Castor seed,,1002,Castor Seed,All Season,exact,raw_season_missing_annual_crop,False
+UPAG,1002,Castorseed,Kharif,1002,Castor Seed,Kharif,exact,exact,False
+DES,1003.0,Sesamum,Kharif,1003,Sesamum,Kharif,exact,exact,True
+DES,1003.0,Sesamum,Rabi,1003,Sesamum,Rabi,exact,exact,True
+DES,1003.0,Sesamum,Whole Year,1003,Sesamum,Whole Year,exact,exact,True
+LUS_AREA,1003.0,Sesamum,,1003,Sesamum,All Season,exact,raw_season_missing_annual_crop,True
+LUS_IRRIG,1003.0,Sesamum,,1003,Sesamum,All Season,exact,raw_season_missing_annual_crop,True
+UPAG,1003,Sesamum,Kharif,1003,Sesamum,Kharif,exact,exact,True
+UPAG,1003,Sesamum,Rabi,1003,Sesamum,Rabi,exact,exact,True
+DES,1004.0,Rapeseed &Mustard,Rabi,1004,Rapeseed & Mustard,Rabi,exact,exact,True
+DES,1004.0,Rapeseed &Mustard,Whole Year,1004,Rapeseed & Mustard,Whole Year,exact,exact,True
+LUS_AREA,1004.0,Rapeseed and Mustard,,1004,Rapeseed & Mustard,All Season,exact,raw_season_missing_annual_crop,True
+LUS_IRRIG,1004.0,Rapeseed and Mustard,,1004,Rapeseed & Mustard,All Season,exact,raw_season_missing_annual_crop,True
+UPAG,1004,Rapeseed & Mustard,Rabi,1004,Rapeseed & Mustard,Rabi,exact,exact,True
+LUS_AREA,1005.0,Linseed,,1005,Linseed,All Season,exact,raw_season_missing_annual_crop,True
+LUS_IRRIG,1005.0,Linseed,,1005,Linseed,All Season,exact,raw_season_missing_annual_crop,True
+DES,1006.0,Coconut,Whole Year,1006,Coconut,Whole Year,exact,exact,False
+LUS_AREA,1006.0,Coconut,,1006,Coconut,All Season,exact,raw_season_missing_annual_crop,False
+DES,1007.0,Sunflower,Kharif,1007,Sunflower,Kharif,exact,exact,True
+DES,1007.0,Sunflower,Rabi,1007,Sunflower,Rabi,exact,exact,True
+DES,1007.0,Sunflower,Whole Year,1007,Sunflower,Whole Year,exact,exact,True
+LUS_AREA,1007.0,Sunflower,,1007,Sunflower,All Season,exact,raw_season_missing_annual_crop,True
+LUS_IRRIG,1007.0,Sunflower,,1007,Sunflower,All Season,exact,raw_season_missing_annual_crop,True
+UPAG,1007,Sunflower,Kharif,1007,Sunflower,Kharif,exact,exact,True
+UPAG,1007,Sunflower,Rabi,1007,Sunflower,Rabi,exact,exact,True
+LUS_AREA,1008.0,Safflower,,1008,Safflower,All Season,exact,raw_season_missing_annual_crop,False
+LUS_AREA,1009.0,Soyabean,,1009,Soybean,All Season,exact,raw_season_missing_annual_crop,True
+LUS_IRRIG,1009.0,Soyabean,,1009,Soybean,All Season,exact,raw_season_missing_annual_crop,True
+UPAG,1009,Soybean,Kharif,1009,Soybean,Kharif,exact,exact,True
+LUS_AREA,1010.0,Niger seed,,1010,Nigerseed,All Season,exact,raw_season_missing_annual_crop,False
+UPAG,1010,Nigerseed,Kharif,1010,Nigerseed,Kharif,exact,exact,False
+LUS_AREA,1088.0,Other Oilseeds,,1088,Other Oilseeds,All Season,exact,raw_season_missing_annual_crop,True
+LUS_IRRIG,1088.0,Other Oilseeds,,1088,Other Oilseeds,All Season,exact,raw_season_missing_annual_crop,True
+DES,1101.0,Cotton(Lint),Kharif,1101,Cotton(Lint),Kharif,exact,exact,True
+DES,1101.0,Cotton(Lint),Rabi,1101,Cotton(Lint),Rabi,exact,exact,True
+DES,1101.0,Cotton(Lint),Whole Year,1101,Cotton(Lint),Whole Year,exact,exact,True
+LUS_AREA,1101.0,Cotton,,1101,Cotton(Lint),All Season,exact,raw_season_missing_annual_crop,True
+LUS_IRRIG,1101.0,Cotton,,1101,Cotton(Lint),All Season,exact,raw_season_missing_annual_crop,True
+UPAG,1101,Cotton,Kharif,1101,Cotton(Lint),Kharif,exact,exact,True
+UPAG,1101,Cotton,Rabi,1101,Cotton(Lint),Rabi,exact,exact,True
+DES,1102.0,Jute,Kharif,1102,Jute,Kharif,exact,exact,False
+LUS_AREA,1102.0,Jute,,1102,Jute,All Season,exact,raw_season_missing_annual_crop,False
+LUS_IRRIG,1102.0,Jute,,1102,Jute,All Season,exact,raw_season_missing_annual_crop,False
+LUS_AREA,1103.0,Mesta,,1103,Mesta,All Season,exact,raw_season_missing_annual_crop,False
+LUS_IRRIG,1103.0,Mesta,,1103,Mesta,All Season,exact,raw_season_missing_annual_crop,False
+LUS_AREA,1104.0,Sanhemp,,1104,Sanhemp,All Season,exact,raw_season_missing_annual_crop,False
+LUS_IRRIG,1104.0,Sanhemp,,1104,Sanhemp,All Season,exact,raw_season_missing_annual_crop,False
+LUS_AREA,1188.0,Indian hemp,,1188,Indian hemp,All Season,exact,raw_season_missing_annual_crop,False
+LUS_AREA,1188.0,Other Fibres,,1188,Other Fibres,All Season,exact,raw_season_missing_annual_crop,False
+LUS_IRRIG,1188.0,Other Fibres,,1188,Other Fibres,All Season,exact,raw_season_missing_annual_crop,False
+LUS_AREA,1201.0,Indigo,,1201,Indigo,All Season,exact,raw_season_missing_annual_crop,False
+LUS_AREA,1288.0,Other Dyes and Tanning Materials,,1288,Other Dyes and Tanning Materials,All Season,exact,raw_season_missing_annual_crop,False
+LUS_AREA,1301.0,Opium,,1301,Opium,All Season,exact,raw_season_missing_annual_crop,False
+DES,1302.0,Tobacco,Whole Year,1302,Tobacco,Whole Year,exact,exact_whole_year,True
+LUS_AREA,1302.0,Tobacco,,1302,Tobacco,All Season,exact,raw_season_missing_annual_crop,True
+LUS_IRRIG,1302.0,Tobacco,,1302,Tobacco,All Season,exact,raw_season_missing_annual_crop,True
+UPAG,1302,Tobacco,Kharif,1302,Tobacco,Whole Year,exact,upag_kharif_mapped_to_des_whole_year,True
+LUS_AREA,1388.0,Chinchona,,1388,Chinchona,All Season,exact,raw_season_missing_annual_crop,False
+LUS_AREA,1401.0,Guar Seed,,1401,Guar Seed,All Season,exact,raw_season_missing_annual_crop,False
+LUS_AREA,1402.0,Oats,,1402,Oats,All Season,exact,raw_season_missing_annual_crop,False
+LUS_AREA,1403.0,Green Manure,,1403,Green Manure,All Season,exact,raw_season_missing_annual_crop,False
+LUS_AREA,1488.0,Fodder Crops,,1488,Fodder Crops,All Season,exact,raw_season_missing_annual_crop,True
+LUS_IRRIG,1488.0,Fodder Crops,,1488,Fodder Crops,All Season,exact,raw_season_missing_annual_crop,True
+LUS_AREA,1501.0,Tea,,1501,Tea,All Season,exact,raw_season_missing_annual_crop,True
+LUS_IRRIG,1501.0,Tea,,1501,Tea,All Season,exact,raw_season_missing_annual_crop,True
+LUS_AREA,1502.0,Coffee,,1502,Coffee,All Season,exact,raw_season_missing_annual_crop,True
+LUS_IRRIG,1502.0,Coffee,,1502,Coffee,All Season,exact,raw_season_missing_annual_crop,True
+LUS_AREA,1503.0,Rubber,,1503,Rubber,All Season,exact,raw_season_missing_annual_crop,False
+LUS_AREA,1588.0,Other Plantation Crops,,1588,Other Plantation Crops,All Season,exact,raw_season_missing_annual_crop,True
+LUS_IRRIG,1588.0,Other Plantation Crops,,1588,Other Plantation Crops,All Season,exact,raw_season_missing_annual_crop,True
+LUS_AREA,1888.0,Other Non Food Crops,,1888,Other Non Food Crops,All Season,exact,raw_season_missing_annual_crop,True
+LUS_IRRIG,1888.0,Other Non Food Crops,,1888,Other Non Food Crops,All Season,exact,raw_season_missing_annual_crop,True
